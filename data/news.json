@@ -1,5 +1,5 @@
 {
-"updated": 1797414650.7167614,
+"updated": 1797450413.1467052,
 "watchlist": [
 {
 "label": "Equinor (EQNR)",
@@ -69,10 +69,85 @@
 }
 ],
 "feed_problems": [
+"NRK: HTTPError",
+"NRK siste: HTTPError",
 "Yahoo Finance: HTTPError",
-"Aker BP (Google News): HTTPError"
+"Oslo Børs (Google News): HTTPError",
+"Norges Bank (Google News): HTTPError",
+"Markets (Google News): HTTPError",
+"Equinor (Google News): HTTPError",
+"Aker BP (Google News): HTTPError",
+"Aker (Google News): HTTPError",
+"Kongsberg Gruppen (Google News): HTTPError",
+"DNB (Google News): HTTPError",
+"Mowi (Google News): HTTPError",
+"Nvidia (Google News): HTTPError",
+"Meta (Google News): HTTPError",
+"Tesla (Google News): HTTPError",
+"Apple (Google News): HTTPError",
+"Microsoft (Google News): HTTPError"
 ],
 "items": [
+{
+"key": "46900e806dcec601",
+"title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+"summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
+"link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+"source": "CNBC Top News",
+"published": 1797450034.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "fcc632d8c839801f",
+"title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+"summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
+"link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"published": 1797444900.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "74e9e74fbe912107",
+"title": "We're buying more of this high-quality stock as its sell-off continues",
+"summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
+"link": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+"source": "CNBC Top News",
+"published": 1797443933.0,
+"stocks": [],
+"keywords": [
+"sell-off"
+]
+},
+{
+"key": "63a5ad12046375fc",
+"title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+"summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+"link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+"source": "CNBC Top News",
+"published": 1797443521.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "12d1c34d24fecfae",
+"title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+"summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+"link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"published": 1797441360.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
 {
 "key": "a0be7d434ecf064a",
 "title": "Is a Tesla Powerwall Worth It Now?",
@@ -4828,66 +4903,6 @@
 "published": 1797216490.0,
 "stocks": [
 "Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "304200cd3ae78171",
-"title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
-"source": "WSJ",
-"published": 1797215460.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "ca4210d6927d9caf",
-"title": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5",
-"source": "Bloomberg.com",
-"published": 1797215280.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "12b8e5b0540fce64",
-"title": "Major Microsoft Azure outage takes down services worldwide [Update]",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDM4TTRHTURINGRPZGhsVDF2aTB4X3NCVlgtR1JHZ1drYThhUWVHUm5hRFlmYVRFY1JfZFVUTDM5X2VlX2Vsel82VUVWemVfeWdxZEpndWhMZ3RfNWxZVVlsUWJ2cnliVHJ6bEhfMWFod2ZpUVI4TjFKSkx4OFZ4ZzM3b3JneGp4RW8yRk41WXk?oc=5",
-"source": "Neowin",
-"published": 1797214620.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "1fa5d5fccdf34296",
-"title": "Tesla Europe Says FSD Is 3x Safer Across 226M km",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3VsSjQwQ1ZHS3UyYS1USDUwZ016d3ozNWk3RXlLeEZTSmM5UVFxVEZpR0gwZnlPQ21KdFBDZkM2WUlyWXZDOGE2VkE0TkpaZlloY1VUM2YtU1FRNU9RZUY4MUpiamhHV2tuQ1ZGdXBBNy1pVUMtMWZvRHRHd0FCRXVXZ2pSeURIQ0NlQV85VkFLalU?oc=5",
-"source": "shattered.io",
-"published": 1797214595.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "a2b13bc65554643e",
-"title": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVoT0h1QVdZSUJ1Rjd5UHRzWTd2dGtMMlN4V0gwbFBPd3BwbnA2M3hMdmZ0d3ZMVklEcV9wb2k2RVhfcG93N0EwZjREZm1nODR0R0VxVWQ3QjZFd2FMLVlqdGR5QlZiZEUwUldKWjN5SEc0dnZBeGdQSDVTWW5EeFdFYmpSRW5zZ1lXYjlhemlpcDllc2szSmJ2VFJvQTctR3dxaUlfZVdLZF9Z?oc=5",
-"source": "Moomoo",
-"published": 1797214594.0,
-"stocks": [
-"Nvidia (NVDA)"
 ],
 "keywords": []
 }

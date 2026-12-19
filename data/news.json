@@ -1,5 +1,5 @@
 {
-"updated": 1797685277.1287801,
+"updated": 1797701777.9090934,
 "watchlist": [
 {
 "label": "Equinor (EQNR)",
@@ -69,15 +69,791 @@
 }
 ],
 "feed_problems": [
-"Yahoo Finance: HTTPError",
-"Norges Bank (Google News): HTTPError",
-"Markets (Google News): HTTPError",
-"Equinor (Google News): HTTPError",
-"Meta (Google News): HTTPError",
-"Tesla (Google News): HTTPError",
-"Apple (Google News): HTTPError"
+"Yahoo Finance: HTTPError"
 ],
 "items": [
+{
+"key": "bd4a8974a35c750c",
+"title": "Grok Bots in Your Tesla: FSD v15 Is Still Level 2",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVZyeWR6ODBTQmRHZkdwQ0lZWi1RQVBYZUw3X3dLOFRpa3Btb2l3bm9rdmQyNkhzek5YcUQwRmplNUx4SXl4ejZxRWluTHpuLUlZcDBCZ2dFVEdpd3lULVR1endlMF9iLVJXNmJHMU5OY05HMVJ1RmtaNk9GZV9xRkxKeVdZUQ?oc=5",
+"source": "shattered.io",
+"published": 1797701293.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "71f493f36a03c777",
+"title": "Text messaging in your Tesla with Grok just got so much better",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTJ1bGNSa2NYSENtVV9nclF2VGdMaWlXYUtuVE1HRUhIYTNLUlQ4TmlSeDN4X2g1c3lLNXgwSmdQRmVhb2FQZTdubnVsODhCWFF3bkkxakFsdXdNWnRXX25LWUJMZjdyTS1xTnVDSEVEWlBMM2w0YjNJenVxczBmekZn?oc=5",
+"source": "Teslarati",
+"published": 1797700859.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "91223cdde78e82f3",
+"title": "5 things you didn't know were invented by Microsoft",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZjhhdE4zYVZJc3Rmby1fcjcxa0c1SmJzN0U4YnczVFF2Sl91VjAzaFRRVUo1QVpIZFpMcExWNTRhNndDY192OUlBUDltYktibTFOTXhyQTdGVklXbnlkbmQ2TW9MY1hBM2Q3WFBYaDg2SFdrc0x6MzJGYl80ZDVBanNETQ?oc=5",
+"source": "How-To Geek",
+"published": 1797700514.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "a873cdf4e0c52d8d",
+"title": "Chevy Added a Tesla Charging Port to the 2027 Silverado EV, but Now Retail Buyers Must Spend $90,395 to Get Max Range",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXBvUjlYSUZ2a05ubzVBM0FKSm9YWVlEcFpTY0FONWVQQ2hFb1BJTXN4LXpFTUJranRYWUMzX2xnSmVnVnBrNGcwRFlmWU0xbC04ZUUzSnQ1a1VfVE55UFdQVlRBc1dNWnMzdXBMVkI3TTlEM2pRNHVPbmViODVRZVpBZEZSUlBaZzlLU3VJSUI1VUZKd0hQOGJtNEJtTG9YbEhHZlBYREQtb29IdGpJcDNLYWNqVl9DNVZqQXVpdlh1WXc?oc=5",
+"source": "Torque News",
+"published": 1797700319.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "92b6eaa3c1fa55d3",
+"title": "DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGRiZUIwSUIwdFlFcThTYmJWNzlZUG1STUpjSWtUNHNQcEVWS2hzTHlELW5GMTRmQmJjZkoyWDVFb3hzUnBKRFhVQ1NRMTEyTHEwMmVWWTFSd09KLXFUX09zd2FjWFJWTTlUUUM2UTRER2NjcmZKclEtN2lsMjJqbkY4bkdnQ3Z3aWZlR0hMaDZ4b2pRb3FJeHFlWXVqWEUycjlaLW54N3VIdmpZZGhFSjd4TUNiUkZDdGVz?oc=5",
+"source": "Security Boulevard",
+"published": 1797700156.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "b06856c68bfb880a",
+"title": "Tesla redesigns its Model 3 and Model Y pages",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbW1FbVI2ajl2MHJtSWt3dnN1NUU4LXhnUEs5MXZLdDlLRS03ZVg1M1VEblQ1TmQ3N05fWUN5cVNidFpwVzR5WU9zdWdUX2FVX1FYeXFhY2VjR1d4cGtXaXV5QzFUUWkwbTM0aTg0VUIteWQ1cS1ZeHF2TkxPZ0VlYWdpVQ?oc=5",
+"source": "Drive Tesla Canada",
+"published": 1797700020.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "47b9e8c9f75e00d5",
+"title": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+"source": "shattered.io",
+"published": 1797699810.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "1dbc72ff2bdc7d90",
+"title": "\"It's a Public Street\": A Detailer's One-Time Tesla Wash Turned Into a Standoff With His Neighbor",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmJxT05LODlVREdJdDJncl9fdFp2NFcwZ1Jfb3RsQTBfb1ExU2hOc3NqdllkT3ZWcHU3YVFlcS03dHJueFc1SVVHaGdZaTQ0c0ZaWlFEQjFvSEphSFBFSVhVRkU3Y2k4VHRDU3B2NkFQejlqTk94Z1RJckk0cW91NmRFczhEb29ZX3ZDNFNSRS1jOEVBTzBtM0ttX3VwMHFSejYtdEQ2NXFKeHNMNkdrbzJrcjFRU0hFQ3Z3dEFVSQ?oc=5",
+"source": "MotorBiscuit",
+"published": 1797699784.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "2fc2aaa762cfbfc9",
+"title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFpZU2xkdm50LThwUFNIT29hcVlCZGlmdmZBVjlVemRoTHpiME8yM0hZZ1BGdVI3X0Y2RVVudjI2YlNjVnhkR2FlcWl4OUpaZUN6aUxhalZVVGtFNVFZM1VxcVlIOF9rdWJTNEhQUlVmVkZYYXR5eVhidF92VVpSR3djc3hUUDY0ek1laGluNXVHT0pMSlN6b0JNMjFuekhYQmgtaUhvYVlIQ1lJenJsc0lUMk9JVDVfV3c?oc=5",
+"source": "The Motley Fool",
+"published": 1797699602.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "64768c6b06fddd4c",
+"title": "Why did a Florida man allegedly smash his surgeon’s Tesla?",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1dUdXQzT0JUNnBLczJqMzF0ZWpQcDlSQzFIblRXRkRDZFNxbl9wU1lEWGJJVDJyall5eXpkSHhyem0yM1phT3FhbEtPTlA5UlZxRzFieXpXeEVmWEVBMEUyWnpTUlZyVGVpZ2kzZThmNGpHRW9BWmpwU2JRYTI4eU9wSU55b1JvOVFSYnVfQTdRNlFfYzJEQ2w3cjRKX3NxUEl0QkRNUDNJVkpObl9Cb3hNcXlsUGlMNUlTbUw1Z090U0NjUGpqNXJ4aEZuVVAxd1FFRWVfTVpOQlFYd1h2STRpeks5bExndGZuQ3pNSQ?oc=5",
+"source": "The Mary Sue",
+"published": 1797699600.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "f52143ed31f3380b",
+"title": "Nvidia investment returns by 2027: Can Jensen Huang-led AI behemoth still deliver?",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa215aThDYjVLNDZsTW1zTUxTeWxlb0R1X1Rka2c1Zmsxd2dUclphNXFyOHkyaUt2RjdiMERwcjlWOHRlLXFtQVFwc3d3ZzVTV01mRWU3dS01Q1VBWlB4WEpFVFVCbmxqc1d2SkJyTEkycFBkb2p6akFPZ0ktVW9NdFhQWFM5VnlYWHhqQ2VFOEE5ODRKbVR0VzlFcEtGbnhzaFd3dG04TzJLaFVZTUdtcnRFVEtBbGJMczhFZ3M3Njlqc0IxY2toaDhoeTRiV25COXVNTE11a1NrMW95a0Z0MGdzd9IB6AFBVV95cUxQT1lWR01RbG1rT0VIV3FncU9jVEEtV1J1TlAwZWd4SnJMRnhJaFE0eFdFZl81Z0xYNlBkbU95RXlQRlBGY3ZGZGJETHBYcTRJUTdFUTNQa3A0Qmc5MnRZOWNWNU9FODY5d28ybkdGTjJvZGcweEUzR3phZWx2b1VRejhSTjhqNnZ0aGw4eWk1TjVuLU9MUzdIRmRZMnJ3QUl4aDYxODlLZXVjNlk0Qk9XeEdYT2gyMlBuZW9ST2RJbkRiWXFEdTdDZFd6R19tWE9DZTdIUWJQY3lyRnAzUlBBYkpoU251TzBT?oc=5",
+"source": "The Economic Times",
+"published": 1797697795.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "bc2008349feb187a",
+"title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+"source": "Investor's Business Daily",
+"published": 1797697380.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "44cfbd00f2e573fd",
+"title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEljejhXY1pTWmU3Rm9VblF1c2tGU29IMU9BMmlZbEtOd2taNzlSZW1JdmhqNjdMVDR1ZmFhejJyRlNEczM4VWRTNUVtZVhEQi1fTnpTc29nN0VzNEZYcWtWVkM2MFdTMjhGQUt4bHNPQ0E5WEs4Y3Rwa2hjNnluU0M3bS1VbXZ6ZFZ5TFlmZ05LMDNEQWNZTnpidDJGVWhFUzdtdVBYdw?oc=5",
+"source": "Not a Tesla App",
+"published": 1797697320.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "c71e5d0dba0ae289",
+"title": "What Microsoft Stock's Analyst Upgrades Mean For Shareholders",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW43OFA3X1MzZ1lrbWdadTdmVWFEdWNFSEN4cTNMRDRSRkRkejAyNEp0SXJCNlNGNXRQUjB2ZDFkS0FtX1FvRkpvV0Y5VUxOZUZtTDloQS1MMXBzaHBKRVB2NjFVZTFZLU1vNjlKbHMyWWJjRENBNzBldDdnbVJPbEtacE5xZUpvX1RSa05mbVpOS2JFT19XTWR4ZmxySVRZSVRLYnViRHBmZ0xfMlhvc1R0ZHAzeDR3c1ZfX2luQ1QzMGNoM0Zv0gHMAUFVX3lxTE9tVHBIandxeVJ6M2pQUUlGNU1EbkpVQU5aRmQ4V0ZJR0pUbms4el9NdzZLMGIwdWhZZXlwZ2huNHNZZXhLcWc0Sk1QS0tFU01kUDN5azNlUU9LV3hVVXp0cUxHNXJYWWl3SkdHblNOQjFRRmpCbXpxQ1V2ZmNRa1k0eXIyVzJpVkZJVndNdjdHYzhHWHBnNkpVV3RiSEUxcGFBNGFla3p6dml4UnJ5MTg5eDhBM1ZXUVJLb1BaZUN1MTlyX09DSXlWbG9RUA?oc=5",
+"source": "Simply Wall St",
+"published": 1797696718.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "992d3f472bc8fc82",
+"title": "Microsoft Weekly: More Windows update issues and a faster Xbox app",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOankxamtBcGdwS280aHdUUk16SXJYOGdRdUZYS1VqOElmcTM2bThWdzZVbDFBRnIycmxpMVJFejFKOXdETUdhRWN2VmhTcm5EYWtQanVhZEZWRDY3Sno5YWdFQk81TU9aWDctLXBKVFdPQ01ReGdXRkxCejFYQkYtcmtIYnJlMXhPcFBaWXBnVGI2bEI4dkRSTFp3?oc=5",
+"source": "Neowin",
+"published": 1797696141.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "801cd0c8f384a779",
+"title": "Tesla plans 48-stall private Supercharger in Mesa, Arizona",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFc4aEtoWWd4MHhTOVNYOUtsSWJ0R25GS3hDdmZhUVdiV1ZVcnYzeDA5T2owYm5mMGFYWGFzdjNVckZLSnozTXNBbU5XOXlQNjdqcHQteTQyOXBiRnJpNUJoc2UwUWNGeElwMG9sQmVFTXRMOHltb1FicTA4MzlEMlFaOVlkV0hn?oc=5",
+"source": "Drive Tesla Canada",
+"published": 1797696120.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "faded43d2954767b",
+"title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+"source": "Bloomberg",
+"published": 1797696012.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "fd92163a5cc4147c",
+"title": "After Nvidia, Washington must close the next China AI loophole",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSHpVTUdmSTBBNV9ELS1oZ3c0LTFSMVZKWS1vS0NZdVlUVkdwbFFSU0NpQlNraUVrbEYyN2FmVTBPYjNHZ3p6MndudDRCdE1idWM2Q3huMjZBaXZ4dUdFWHYwQ29tOE1xenpEWDNFWllsdHJYbVE3NkVtVdIBgAFBVV95cUxPMmxmd2NyaE5LT2RwWGNKb0I4NHBaVjhYd29xU25EVXNzanVKNmZ1ekpYNUdfclREQU5Dd0ZGdnBsN3hCdkl5OTJfbTRMZzh4NVdudklYQThBMkZQdUxBbHZNQzdZSVpsM2RNR3cycy1VaEtmdk1oTHJoS2FoSGpOZw?oc=5",
+"source": "The Hill",
+"published": 1797696000.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "89fe0e3ad66ee983",
+"title": "Nvidia's Jensen Huang faces Congress: three big questions",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03ZW1LNEp1enRZbU1walM2YTFJV0lOYWRsN2NocWdFTFZhdDdodW5rbUdMYTJDY0lia01LdmhZMFlJLXhWb0J3X3lkYw?oc=5",
+"source": "AFP.com",
+"published": 1797695928.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "4d3c646645393efd",
+"title": "Deadline looms for U.S. iPhone owners to claim Apple’s $250 million Siri AI settlement",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHUyMlRKX0UtY1dsSkRnSl9GejlPR2dwMWs2QXpjMEtYZG0yMjFoTXdSZEp5OHdtTi1XU2sxRmxkR2E5M2xjT25XV25nM1RhTmdPZ2I1bDZEbER3VHd3aXU3em41MnYxSzVpYnd6QnA3TmU3RkFxNlV0Zy12VmtyUHNzOEV5VERhaXhNZk1VeUhFVUhFZlBDdkZ3RG8xc2tTaHlDeDY1UGpJeTFJVmpDc0kwLXRrVk1xR3REddIBwgFBVV95cUxQLXdvU1ZELVNfTExITmlacWRoNXc3d0tpY2hEWUw0VmdmYkRscGJDb3BMOHV5S281czFlM0pteUZuektpdEYyOGhaWGMzQ0pSejJlbkxnNXhvMm5mRDVkc1RtZXdBUTMxWHU2TkYyOEE1UmtTaWdBa3dLOWVIYnNjanVVd2FiOXRQdVU0QmFvZ1ZoSVlwU1BhWUhjWC1CMVlzZ3FTMHdUSUFqVFNyT3hiZFJ4YkFwcXlIVTl0bEZPakY5Zw?oc=5",
+"source": "MacDailyNews",
+"published": 1797695437.0,
+"stocks": [
+"Apple (AAPL)"
+],
+"keywords": []
+},
+{
+"key": "4343dd6c44279d77",
+"title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+"source": "Tom's Hardware",
+"published": 1797695400.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "013d1cece4e03ed0",
+"title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlh5MjI5NmpxbGNtdTBHMWpzdFA2Zy1ndXg2ZVAxWTByckVGWU1iaUgyaVlZMnJiU3A3c0MtM0lNeG5VWEt2N0RuYmpTSXlUY2tvWldfMkpBMlphcmd5YnlEdnUzcHlkbnR2S25jcm5KRnd3aGUyOGYtalhVdnhOUmNUVnl4Q3NBdjJxZFFReVNfd2UxWHlZQndtYw?oc=5",
+"source": "Not a Tesla App",
+"published": 1797695340.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "11ebd24ff2b3ae4e",
+"title": "If a Stock Market Crash Is Coming, This Is What the Late Warren Buffett Would Do Right Now",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQck1CV2NWVklsZ0xzVUx0NlVMX1QyVVRMdVZ4ajN5VWZ5TGZXaEZPUDhqQWF3X1M0cG9tZ3FhcHB1ZEZlNFVZZ3MzdUxkcXNoVGFjdUhJM1dTb29SQ01iOXJGUXI0LXVCaGV3RzFZTVF3akwyRmpjaU53cHJQVzdWSkdkWUF2bEJKeDRMVEJ1UU02aHBDNXU3WlNyWktKZUJ4OXpYYWFlT1B5eHE0ZHNmNk5ZNkZQZw?oc=5",
+"source": "The Motley Fool",
+"published": 1797694802.0,
+"stocks": [],
+"keywords": [
+"stock market crash"
+]
+},
+{
+"key": "a711d1b16a8ea342",
+"title": "Microsoft will close out 2026 with a slate of 9 Xbox games.",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlEblVEV0NTalQ2NlVyVVVFWVBNa1hZMVZWSHZkWTN1bDhIYlpjVE41SFlYaTNaUHR6OTI3amlxV09NLWc5dmtTNjlYUVZJeUx5TGtMQ0U5WFo1Y19OOGUxbnNEdE9wR3FwNEoybXpwUjUzdHQ2M0pvajRvMHU2SXVJT3FadVRyclhPRDhZWl9JZw?oc=5",
+"source": "GameGPU",
+"published": 1797694616.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "68018730004aa4d0",
+"title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3gyY3ZKTnhPWTBoM2xsU0dsS0NrdkNUekRWc2V4TE00RXBEZGdsQ2RoQ3FIZkVkMUFxU0lPdVQ0dlVudTBYcElUc0VBb3FrOW93VldnNURvMU9GcHZJUmZnRW82QmRmREE1Njd1NmNVSDBFOUljRXhIckhFQ3Z3SEljZU93T3pjN2hrc0d1Zw?oc=5",
+"source": "Yahoo Finance",
+"published": 1797694591.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "e1249ef31492fe80",
+"title": "Tesla's Terafab Chip Fab Cost Surges 167% to $8 Billion as Texas Buildout Accelerates",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZFMxbDdFdVRGdVNZd2M2VTVYQll0R3V4aGVkTTctU3FveEJ6SHo0OVR5aF9lMVFNOUM0Qzk3d0o2WWxOcnloSWVVam9TemNMTldTUkxlc0x6SHpocFdoVEUxVjlrV0xZek93LUI5ZDM4NUVfMFE?oc=5",
+"source": "BigGo Finance",
+"published": 1797694500.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "9036625bd96c07b3",
+"title": "1FBM.XC Interactive Stock Chart | Meta Platforms Inc Stock",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kcTdsazY2ckxkSzlOTHIxeDhicURaWVI1ZjBUYWRIY0w3UV8tM29hS1pOWVZyczVZeGtQZjFBQjJiU0Q3TXVtS2R2Z3ZIVHFY?oc=5",
+"source": "Yahoo Finance",
+"published": 1797693836.0,
+"stocks": [
+"Meta (META)"
+],
+"keywords": []
+},
+{
+"key": "afbffec4f5e3d68a",
+"title": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFprUDJnaDRBOE81NXdQcm90V0tNdDNFNlBNX3QzZm0yUnY5N0phVlhMUkNGelNZUnAyZFYyMWs5Z2hWLTcwbkxZXzBTOWxYYV9TQnJLc2JrUXVZQmhfeEk2N0JKSnMzdzJTeDhUa1R3NTR0SW9lbmQ5WFp6Vm5nWDdPVG4zOHpaTmtXU1NCYlpTQ0sy?oc=5",
+"source": "Yahoo Finance",
+"published": 1797693698.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "245e5b83c7357ed6",
+"title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5",
+"source": "Tom's Hardware",
+"published": 1797693600.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "3d5090a285327ce9",
+"title": "Tesla May Restrict Supercharger Access For Drivers Who Skip The Virtual Queue",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1g5b3pVMGoydTg4OE9CWmFQSWhSYXMzUHdveVRUN2pPa1NHYUhMRmNhUjBWcHlQYlhndURfb1R2UnZ2X3gtMmoxNHFqLWlyUnRPLUg4OXRxX2NSazdGTU5KMW9UU3RsTUJWMDRxVmlMeDQ3VGxvNndfLW9fY1RveExfOFQ4ZU56VV90bFNra2R3RlBsOFhrMU94YVBxQWdD?oc=5",
+"source": "Engadget",
+"published": 1797693300.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "48b96920461d6c9b",
+"title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVUtbVliclRZQ0FqclBHOVdnVVE0NkVPczVLb0dGU2RLSWNvVzVUaFBLQkU5Q2VocTM3MENLSXl4ZkxnVzRhVnk5Q0JILWxjOThMQkRralRoRWg0WjJfX29pcFRTQTM2a1J1VnJPQW9hUFpvUXVlU2xneWlGcXZNM1V1eUVsMDVDUXV5cHhIVXhRQ1haT0VUVg?oc=5",
+"source": "Yahoo Finance",
+"published": 1797692972.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": [
+"selloff"
+]
+},
+{
+"key": "23c6fb18d460e0fb",
+"title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUkwaERQbjhlcy1CZVRrUFRZNnlSQkdzTWNoTFNXN09HcktUMzduaEdjbVlNeEpCeWVtZU53UjQwa1kwcTcyVnc5a181OE0xLUVTbGtKMWNjd3BySDJfNVhqdDZzUTNuV1N4cWN4M3lWTXJfdkZ6NzBxMnNwSElUWHlYbHk2VW5iWHhiSzFTMlptT1FIcUl4c2hwZzZCZw?oc=5",
+"source": "Yahoo Finance",
+"published": 1797692790.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "3aa2bcf19542d1a3",
+"title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenVyR212Y28xVmYwUmJUX3BES3ZyM0lXem1fU2ZFaGlQVy1GMk5pVTl3cVA3d19ZSmRiZ25qbFV1dkQ5TnRZcGxaVUEtamNaemJDZXRLSXhBWGlMV1NEcHZvaENaeDlLMUx2cGpGVEx1d2xpQ0hlSW82MUNSZFdQdnhjNHJOczJ3S2VtSTdvTVRiX0V4QUJJQVF6ZWtsc1pubEE?oc=5",
+"source": "Yahoo Finance",
+"published": 1797692788.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "48288a4de30ff24d",
+"title": "Microsoft urgent encryption warning sets 2027 deadline for critical systems",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmsxWDI1ZTNycU1EZXRCcWxrVFI1aWZyZ3dHRmt5ejVlc183bExLS3lZUjM0eGVTTHp6MjRBYnVGYXU4TGQ1ekI2TDRRWHRBM25vSl9BQTRfNmtOVXlRdHVfaWc3UGVkcDRadTREVHhySVVUM2ZPSmkyWWhjdk9ZV0lSLV9DTE5rVVI4X1RSTUJKRHNXV1hMTUxIQUFfMjVBOEhJZg?oc=5",
+"source": "Beinsure",
+"published": 1797692649.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "3c6f9e8653d34852",
+"title": "Own Microsoft Visio Professional 2024 for Just $38 Instead of Renting It",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjY0UFYyRUVOY0ExWXpLS2RoaFNrRTJyblhoMm14a1dDUEhtdXRDOERZY3NYQlFFenA5TkdjWmZEaVU2SWdwZDVPZVpEWEwxVUlmOVMwbVZEYjdSZVdzTnhzSC1uazFkX0JLRExxSmNuMEdrUVZ4UVNKR014TXpkaGlNVVlLbG5mWUdIcTFyVXJZSmZsemRFM2tDaHhuSnFG?oc=5",
+"source": "PCMag",
+"published": 1797692411.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "a5addd669d37c6c3",
+"title": "NVIDIA launches Nemotron 3.5 decision model for agents",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
+"source": "AI News",
+"published": 1797692058.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "a6779602158594c2",
+"title": "Italy gives green light to Tesla's assisted driving system",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RcVlTVEFfVUN0aVE0eVZhSHJYVFRvNWtiTi0zd1huTHVaVHpkUUxudVRJblhVVWc2UVdQV1JWenpyWjRfZzdLNXNYNA?oc=5",
+"source": "AFP.com",
+"published": 1797692036.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "9662b414339d236f",
+"title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+"source": "24/7 Wall St.",
+"published": 1797691920.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "c60d4b474af58f23",
+"title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2ZvNnA2VFdoUGpTZkRaNkhTeHVqdXJoU3lUc1NEUGZUQjNlbms2V2U4WFFnRDdoMTRJMUFubUNMQTRoSklqYVd3VmdlMFVBNGpiWEVvWW92TXIteUxoUW1DMHZ4M2NqanR4U1FiaVhsRktuVXZhTGtrbzZiR0tWVlZVOWJZRzlnNWdfUDBVenhfYTZncjlqaEY2QQ?oc=5",
+"source": "Yahoo Finance",
+"published": 1797691802.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "8f28eada9e3fe34d",
+"title": "$Meta Platforms (META.US)$ ...",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHE4ODVfczFzbkJ2dzlWYkhNb1paNkhrY0VpRTdfYkVpOHo3dnJ0bHBLSEZxSm5teDBtdEVQZlBrRG1yb1VlMVVMOHVtdUZuZGFfNzRNSldHcFdvb1dDcWdZMG9JdElrU2hJZ0NYelU0a3U1bE42ckowVkt0U3ZrM1B3?oc=5",
+"source": "Moomoo",
+"published": 1797691633.0,
+"stocks": [
+"Meta (META)"
+],
+"keywords": []
+},
+{
+"key": "abc1ceee2575ac80",
+"title": "Microsoft Password Manager in Edge: Find, Edit, Export",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSUdST0VXbFFjVEJJNU96a2NBMkFWTWFZNVZoeWd1d2JGRlloMmdvcmFvZGhBRUVENEZPd2dCZDJiTWhEY1BEUEFWNWdHYllrdFcyX2FpclhubjJIZjhkWi1iNXcwZ3hMdVl3?oc=5",
+"source": "Digital Boom",
+"published": 1797691545.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "f112da43d617e6aa",
+"title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNS1yY1g0UFBoZEVDOXcya3g0UjExTXNxdnpKd2NSOWEzc0pqaHZBTnNzMXI0cWFjM0g3MjJaZmdHZWpTMWh6S1FlOHFhSVYyakNCUVhOa0pNaFUwZ01oelA5akNZY1BabUpNazFYMl9UWEZRM3lCQXlzZ0VGV2dZTnMzREV5Sm9CWVJGQmItZTFyVmVWM21fMUxUQ05CbWs?oc=5",
+"source": "Not a Tesla App",
+"published": 1797691140.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "2f79903c1209a248",
+"title": "Sanity Is U.S. Politicians Freeing Nvidia From Export Restrictions",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjNKSjZEdUF2bmJPOUNFQk5vZUdpZEt3b2lJTVE2blZkenBmc0g1eHpNRFYwM25FamN4TzdpRXJBSG9lNzk3bEdPLThRYkVHblhxVFF5VmY3SVdpU2dYMWRkZjRKUnVqTmlZSWJkems0VTJNSTdKUDAyT2lOVV9xcVNTUzVNQTBSZFd5N3dyZEFCZkZ1SHZZQ2VORF92VWUxQUNRdU5vYzYzNmVWSVVUbk9ULW5oQQ?oc=5",
+"source": "Forbes",
+"published": 1797690631.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "d0de4a319d0c8617",
+"title": "Cyclist stops wayward Tesla Cybertaxi from driving down beachwalk.",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTdsb29sZFRFRGdpU3B3M2EtTVZrSExkdXFHZFhLZElkbjVXNXhzRnVfUDh3bFhfaUl2bG1tY0JnWFpNVGRNRTJlbzN1Z3k1elNndENTUGJyMU1XYm42cmJMalNjVnBpVkJObzRpZndCcS04QlhhaVJfSW5VamxEN19hUlF2elNTR18tQXNBSDBnY0h1dElIbw?oc=5",
+"source": "ABC13 Houston",
+"published": 1797690611.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "c5e16f6d2816a771",
+"title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVlBa0dnUlZVQ1VVVExWTXMwS3JFSnFmWnBNcFUwa19ZNW9LaWU0UFJReVRLeEdidVBSYmFfc0drMk4wYUZGeGJ4Y0VCX2hSSnFMRV8zYkROT2xQTTQ0NFdKQk1ST3UtbHVLbEh4OGJZcEFMQ2xhWHVISmVZLXNvZmhxazlrTFA1RUZYandsTUstSi05em55TVNUUUl5ZU5DWmtrUGoxNEM5TFd0c1R1NjJhREhua0NCT1hTWTVBQVp6QQ?oc=5",
+"source": "The Motley Fool",
+"published": 1797690602.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "c07719747bc56775",
+"title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3ZrdHNpbEhRMG1kVkszU3JrMl9LN25VVEhtS01nTnZxRzZXcXJ0eml0SDJ1d09iMFhWaU03WHhMTDNQOW1nWVcwOXllUzFzVC1CNjl2b0hRVGlKczlGRHI1dnVqNk5icUpBdmxQbWlmN3cyWXhRc0s4SmZyRGZoWlJZYkU4cW1GLTZtTTNuZnk1UlFJ?oc=5",
+"source": "TIKR.com",
+"published": 1797690375.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "52e997e8ddbd3bb6",
+"title": "Stolen Nvidia chips",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclI1ZTRDUklXWXduWExISi1SUmRTcVJINmJDelRQM0pReXZMbEZiLVBtUVd4Z0pEN1NMUGZHenE0RVk1X0VLa3IwYzFRMFhjZFhPSFc2TURqdDVHNjJ1c3k0Tk9iM0d1OWNVai1ZSzZXU2ZLZWQzaWNMN2VpVnRsalcwWjhHV1RyQ3BnTVMtSGNYRzlYWEdXcmRKeGdCYW1MZ2RXc29RV3loZHpST2F6b0VB?oc=5",
+"source": "LAist",
+"published": 1797689805.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "1b0699cb98644ccc",
+"title": "Best Tesla Models For 2027: Which Ones Are Actually Worth Buying?",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUWRLbkRoOG1EUTl3ZTNXMUhHWXdmN2NqWkFoMjJINXI5SlZjT0k2ZVJyazMwVVlRRFRxYUhYRTBCa2NQV29GNElFN1Q1M0lJTktuNFBR?oc=5",
+"source": "CarBuzz",
+"published": 1797688811.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "3ddffe35383ad21e",
+"title": "When I Come Back Like Jordan: Chicago Bulls Vs. Nvidia Bulls (NASDAQ:NVDA)",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeE55RXh4dUswRDkySGc1b1VvbHJiUHZFVUZ1NFRqbG1ZaTduVlUzWDlvYU1sVlVrSnp4eHdBVkcxVGxhTWVjV1dFZzBTMDhyd2VPRmE1UEJhRERzandvMi1IcjJ3eTA3ZlBJeEFmUDF6OHRnZm5IV1FOeUo4eGs1cjhaUGV2bGxzUEMycHE3T3F3bHJmS1hVZGF6NXdGZE92?oc=5",
+"source": "Seeking Alpha",
+"published": 1797688800.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "afdf1c7ca03c7ae4",
+"title": "Nvidia chief pummelled in Senate questioning over affairs, China",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15RV9NMVVUNzgwQ0xucWd1VTVYSzdLR3NZb2VLMUJpZDU4b1ozYU14YXRfYmxTWWNvdmxGVTZRSFlOUzUyTndWYWNLUQ?oc=5",
+"source": "AFP.com",
+"published": 1797688557.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "7971e95b194f8442",
+"title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTExoU0Fwc29pZVhLSzZHXzZnUlAwbmpzbUtfZVN4b05COXc4SHVzRVozYmlhQ1REcEMwYlBocnNwbUc4VHlqdnE4RzdKeDJkLWdmcHZjVC1UUk1ZRXR1YnZKTXctUUdpdHQ2dFp5V0tJeUpuaWVGaXE1OXd0MHpMY1BnVm9rYnBzNUFHSUM1aTZpSWhuYXo1eGl2azQ1aU5ISFh6NGZxX0c5WERpcEF2SkZOV2N1U0pNRGdzMDU5SzM2dW1WXzNPdnJ6d1dzWWFna2xEVmJZVndJOVU?oc=5",
+"source": "The Globe and Mail",
+"published": 1797688252.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "07ffb61b9fc0c3ca",
+"title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
+"source": "Yahoo Finance",
+"published": 1797688251.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "02bdb657bab40f32",
+"title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXUybkRZT1lvQ1NDeGpra3RNRFVKUW1MR1pub1V0V1IxTTVkb2NaM2xfcHZjYlhDVlk0dzlOajhWUjl3akhjM29pM0lobUlVaS1yaGt5MXN6dVJQMlJRUXJub3RCdmxTeU1FVUFvSFRkWmtwb005NHRyX1ZQUTdLM09DZXByT1VYQkFKYy1YZU1YTHJxUWNR?oc=5",
+"source": "Yahoo Finance",
+"published": 1797687385.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "546f5480bbe0b297",
+"title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+"summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+"link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"published": 1797687060.0,
+"stocks": [],
+"keywords": [
+"selloff"
+]
+},
+{
+"key": "3dbbc79f8370fa98",
+"title": "Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5",
+"source": "MarketWatch",
+"published": 1797687060.0,
+"stocks": [],
+"keywords": [
+"selloff"
+]
+},
+{
+"key": "86dc5832e8179e14",
+"title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTN2Z0g0QXBRUHdqVkR3U1ItcGJQVnpnM3FkbzRFek9HcW9iV1pKcEd0dzg5c25qVW9yRjY1STZYX0w5LVZkZTE4Qmtjd2o2MjNaNXRId2hpcVhvRzRTbk9Ybm1nUjJGU1pCdTk3TWhoUzBiVEYzQ3RWcUl5eUtzcU53NDhGb3dlSXI1RWRxeWpZOUxsOGI0ekpza1ExeGM?oc=5",
+"source": "The Motley Fool",
+"published": 1797687001.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "260b08aaf5888fd7",
+"title": "Rep. French Hill Says Nvidia Chip Leak Probe Far From Over, More Trump Officials Could Face Questions — ‘We Don’t Have All The Answers’",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNkRYZXNIU2xCcnVxMmNMMUsxNlA0VlRxZnlKei15LVB3VUVIUjNoWG1fa0U0XzJPNEtCY2ZBbnYzRVdJb0llTHRTaXJiMk5DSjM5dEtrVnd0aVVVeVdmQWNyOG82cUJCRFJ3VWgzcTVzV1RkU1Rjei1ma3VnMDBLMjBVRm9jZkhLSGlsY1VRZzl4SVdjdTd3NjhhZk4ycE85My0zYk5jNTBEalFSM01POW0tclYtNUNXaU5lZFhKc1VRaEFLN3ExcEVJZG93M0dvN2J6RzFyUWF5R0E?oc=5",
+"source": "Stocktwits",
+"published": 1797686976.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "2ab9052f72b2fe75",
+"title": "Tesla 2026.44.26 Release Notes & Rollout",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mU21CaVlQZkhHbjQxRnRldkIzQU50V1g0Wlp1WFZDVWVHcGpfTkJ3V2ZkZE80ejhFMzcwR0ZYR0k4MzAzTi1zbzFqNzRkSDMtRVAySVNlZXpaZF9OSl94YnFpOXIydw?oc=5",
+"source": "BASENOR",
+"published": 1797686927.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "f166c3819abcbf26",
+"title": "Nvidia Stock $141: Week Ahead After a 19% Rebound From Low",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUF5STZMMFNKMFRGcG5VNHFTWkFZZTc3N1g0U3JsaFIxSjU5ZnB6Q1JhQWRjdFVrSVJ4N1k1NEplZ0hBZFhTeXVPbjRLZklGNVI2V2J3SF8wZkNWVDRfWXZqdDY3UUJFMjRBNVVGaFB4bUp2V3YxMy1LU0M5YTk5eGM0ckVUNEh0UV83d0YzOGpWMmF0UXB4cjA0SUpoZjBpQ3RDQVE3RVc2NmNFRVdfUktHTTlZbjVfVTBr?oc=5",
+"source": "FinanceFeeds",
+"published": 1797686432.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "cbc263a693208f43",
+"title": "Microsoft speeds post-quantum shift to 2027",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IRGRGUU1YdHZYc2NkQnZNU2lnb2JsVElqRFFBQTN0Y29TRU9jbklPUzlVd3l1bGZwY3Q0aE9VdWhHQmFQbHlseGZXSWZLb3lmbkdjOGZGUHRTWGQ2TllQRXU3TVZhQmIxY1A2U0xtbFQ2dmZLc2NHeXJkTjlzdw?oc=5",
+"source": "عرب هاردوير",
+"published": 1797686402.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "e47e3b99e9dd593b",
+"title": "Tesla passes Waymo in Texas fleet size, but miles tell another story",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHAyNlNSUjllTlR0RDVpamhfTGZFWVdQc01TYTNGeVFOX191M25NRkFvZ3pTVVA0NUhtdFNlZFBPRUZOOHVrMncyN3pjU2lESHZRTGd2WFNsbHN0VGZtUkJWRWw5ZjZMVElhMUc4Vm9KTGtYbzdGM0RGRi1PRTBwVEhGbGlTUThZR3Q5WVN3?oc=5",
+"source": "San Antonio Express-News",
+"published": 1797685958.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "a311766dc8a57634",
+"title": "How Nikola Tesla Lost Everything to His Most Ambitious Obsession",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Xc18xQzdkMFBVN3l4RVYyYkZNNlRKeGRmRTgwS3FHTjUweUVybzVlODlicHFYRGotVzlZQ2FUTlV2UVpfWFluNElfRl8wLUJ3MU1TWm9KR0FtemFtd0Z4QmZ3WFhweVA1UFpjZHhiQUNsNDNfcjRCcm5tRQ?oc=5",
+"source": "TheCollector",
+"published": 1797685494.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "4c6e18c3268a67c3",
+"title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lteVQwekc0WV9SUm5NRUtRRlBrQWtTZEJGZVlRZ1B4N2hDM0xrMGNTWlRKam5Mb0RlcVVCT2swRlhsVGxFYUE2TmRzOWVpQTdERUwyaWJRaU1la2NFMHAxQWIyU093TlVSMWRYNHU2eE1oQm4yMU5xR0F0ZDZYWmt0Rml2SjB5QTUzWGtBMXd1a2VKQlhwNmgtcEJhZw?oc=5",
+"source": "Yahoo Finance",
+"published": 1797685419.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "7f66ab0b7688480c",
+"title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVERCMVRhamdtUXpZcC16NzRyTThQUXV0X1ZMcWlJbW1aSVVKSlNmOHZoMktiUDJEWUZWblZjTXhoVTEzUXVlU0pvalJEekFEalpjbm9vRE9INHZpQVdjcFJPaUhFV196U2s4YnVaODJBeVpVZDRSTFVyRnJnR1hSOW9XRnhXdUMxRXlDVnp1aERSbS1PYzNmaUotSURlRGdEWm1MdTdnWi1WZ1FUUmQ2LTM4bk5yUQ?oc=5",
+"source": "24/7 Wall St.",
+"published": 1797685380.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "efb8045c5ba071f0",
+"title": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaXRxNkJNWDhvc01Tc0FHRlRUd0dPM3FZRF95SGQweDJSczd1QUNFQlVMNVVXeG5BbzZERXZ3ektMWGdya2Z1TTZsUzFGVDBNM1p4SzhFdlJOc0t1SlJoTFI0aXNCQy04RTBBTFM3OHBVTkZ1VnVDVGduNzVDMEhlS3NVM3gxSjRielBrM3N4a016WHA2dHVRaFZR?oc=5",
+"source": "Autoblog",
+"published": 1797684300.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
 {
 "key": "708a066cadd01927",
 "title": "Nvidia controversy: What is Alice Huang doing in Shanghai?",
@@ -123,6 +899,78 @@
 "published": 1797683402.0,
 "stocks": [
 "Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "efd472c59b7c4f46",
+"title": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1A5SW1zUktONnZvYU9Sd1Z1YnVxNHNWNm16SkN2MFk5dV82RHJEenVQUEJmM1BFUlhLV0Y1V1JLRzMtRTZHYi1JNG5sSG91QklVaEFOZEhmVXlHdVdfSjJ2WW9LajJ3M09tMzhTRWpKWEdiRFdWOHJMbzVCQ3JHT2gzOW1adk5zZUQ3WF92NjBacmpJN3BCVE9IRzJEa19OaVVlaDc3azlTbVAtM1o2cjNxUVI0bmlRUTFOcmR1aw?oc=5",
+"source": "Nasdaq",
+"published": 1797683220.0,
+"stocks": [
+"Tesla (TSLA)"
+],
+"keywords": []
+},
+{
+"key": "d112cb2b1c43901e",
+"title": "US Congress eyes tightened chip controls after Nvidia scandal",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tV3VaTDFvRGFTNnJLZHRYV3BYNTdzdGh1Y1lBWGs5NHZWZkF3WnQyUThOLXZPZXJQakIyUE9jZTBVWE81VTNpMldmcw?oc=5",
+"source": "AFP.com",
+"published": 1797683187.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "595ed282a8a087f3",
+"title": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTloyNl9JQVIwbV9wWTRkSzZ1Y2FoTG0yOWt1SEFCS3J4QU5Xa1E5Q0h5cFVIZ1p0UmJQLWFZYW4tWmxrQzFvYlFJWHBhOEpPQkdKbklqMklwTmhBYTdIQWVKT21idFlfaFZwSFpsNVg2WDV6N3daWW1VS3RxZWMyYkM2QjlTOWUzRVUyX0tQMkctUllTSXZPTkppaEkwZmlBYndfUHZ5MDh2NEFrdFZMMDVtOVl5di0wODlSTGVCVlpsQXpjUGgwNlZZUWlHSHBPRXfSAdgBQVVfeXFMTTJaNWtJZklFam84eGluS0F2T3lfMlFFaHA4TU1ZOGJEbTJXZnIwblhzR1F1Z0hwR0ZzczFTRlEwNHkwd1RGMm1uY0NJVXpFanlVRUtSRDJsWkVYRXdBVW8ydEtmR3NadTBWTjdLSmR2Sy1TSHlrVXVKTDJUcWhuN2ZWbi1NLVlYVVhmZDczVUYzV1NrSHdqMFRBN2NtdW14eTRuNGR2NldBbnZDVzVuLTYwZzNqbGloYUZUOVNJRHhwZkFKVUl2YzlQaTJuZmp3R2UxUFUtanA0?oc=5",
+"source": "The Hindu",
+"published": 1797682945.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "f1712782ff6bc0de",
+"title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXdzc015OWhDTFBjMG9KQnlmMzJubUQ0Q3lzQkgzTmR4MVdkVld1XzItd2ZBTzRta2ZqMnNMVUR0VXdraHlkLU80amtwbEVPa1NFbFNBU09aMUMzc25CU3BhSFYtS21OQzZ1NGpLcE5hSnQzcDR6MU5EWmduYW02VzhPa2thN25wc0gxdTVtYzlpOGp6bUViYUhRQklrT2ZObmU1aklxbXV4QUlIRDZNYnlpWTFPRTFscUctcE02ZXFRd0l4M1dzd2JKRHdsQmtFYmlCeGxOYU5MSXNjaHZhdTdJeHJCQjJtOHFVOHZ5MS1BbzdTdVY5UkcxR1M2b1l4VnpMYU5Za0FfR1RKSHlaTjlQMFZKeHNDNHdtR05vUG1zdDJxY2JJaGEwRTFrdzRIcDRvdk1pWTA5NW9tWDVUR3NsYlc5SE9pU2F5VVJoWDBkaXhFQjhKTGQ5eDY1Qzg?oc=5",
+"source": "Tom's Hardware",
+"published": 1797682800.0,
+"stocks": [
+"Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "867ca70130c4fc3e",
+"title": "Watch CBS Saturday Morning: Congress breaks from Trump on Epstein, Nvidia - Full show on CBS",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CLUUwb1JZSGNXNV9OTTBxMmtMejRuRnFCMlBNUzc0dzlsd2FIckZIVUVlbmxzZ0x2OG5pN2RvSHFpdkIzTXNGUmxWWUtvbWZHQXljZEE3WmdEU192SGtWUjNkaF9xd1A4ZGx6eHd4T2U?oc=5",
+"source": "CBS",
+"published": 1797682620.0,
+"stocks": [
+"Nvidia (NVDA)"
+],
+"keywords": []
+},
+{
+"key": "8c29f5618afeaae5",
+"title": "Microsoft Pulls Its Post-Quantum Security Deadline Forward to 2027",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEJ6RXVIYmFMNmpnNzFXaERYVEFrS0RlQWRMSW5wUU1mbnBDUEVsVFhEZHh2MVVPbkJYWDdDbnFkaWNFWDZjREJZVEg4UUktMTBYekI2YTZYYkJCdjhrbjZkT0ZlX2lST3BVTEV5RllEOXpyVXBjM2JHcVJoUkRQOU00WkVweW9WU25xa3lNT2drd0FqLU5VMg?oc=5",
+"source": "Arageek",
+"published": 1797681996.0,
+"stocks": [
+"Microsoft (MSFT)"
 ],
 "keywords": []
 },
@@ -195,6 +1043,18 @@
 "published": 1797680301.0,
 "stocks": [
 "Microsoft (MSFT)"
+],
+"keywords": []
+},
+{
+"key": "bce6addb10935518",
+"title": "Musk's SpaceX and Tesla end merger talks",
+"summary": "",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNMHAwN0VkNWlSM1Z5eU5qUHNneGxleWYzT21XaXJ0ajM2ZTh0QzZrMFlCcVF4dmJvQVhQUm9kUmZKbGM1dlF0WS0wVQ?oc=5",
+"source": "AFP.com",
+"published": 1797680220.0,
+"stocks": [
+"Tesla (TSLA)"
 ],
 "keywords": []
 },
@@ -4015,872 +4875,6 @@
 "published": 1797604007.0,
 "stocks": [
 "Apple (AAPL)"
-],
-"keywords": []
-},
-{
-"key": "ceb6e05fc39fa01f",
-"title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1dZOF92TTJWQ1ZmdzdDcFQ5akFNOTFIVHZOSmhyeHhzZkVsbmdrZDFmM0tEWC1XOVlvcU5rLU9Od0QtUk5NejNJVTI0TDd5MWVta2c1SjFIazRHZFZxZzFwVkRzXzM5VTZZRng3NUJEZ0ZsT0ViOTRNLWJ1dlNFOFY2ZC1uejZieV9rQmFvRFl5TmV0akR2emVFQnpBTmNvaUxIdGJXZmRLUQ?oc=5",
-"source": "24/7 Wall St.",
-"published": 1797603720.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "9fb6acf44e2d7064",
-"title": "Congress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVJsZHBwcjN2RWlnVFVmRzZCb1pVZHhvWWtudEVEUW1WLVJVS0JHUmpvbDlaLUw5dHhYWlE5cFg3RndPVm4yM1VTZjUyd3BBMUNfOGFSUUpQREphbFlzOE9uZHVZUU5pa001eC01Wm1BT0dFWGNGS3NKUW9QTHBuYy1zWl9MZEZVYVFqOXRKVmwyNXVRUjQ4SU8yRjBTZG8?oc=5",
-"source": "Tech Policy Press",
-"published": 1797603485.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "a792292081ddc730",
-"title": "Equinor Selected to Supply LNG Cargo to Greece's Alexandroupolis Terminal in January 2027",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWRDeVVHUVFFck5adkkyVzl3NmhULW1wUmhrVk9IQ3RPQjhfbThfQVFQMjFBZDRQVklyQnY0VE55SWtJZjE5R01pbVNtazlQcTJOZ3VucDNTNnAyejVhRGhIZ2ZrTWJCcHRkSUpha2dLRnh5V3ZwVVdRMTNrUnF1TDVXSnBDS3NyYmpqQmNLSm1HRHB2RGp6V1NxWEJud0syaEw3OUhSb3pWZXgxY2lhY24zMzFxT3BMaEswb0FpTTI?oc=5",
-"source": "БТА",
-"published": 1797603312.0,
-"stocks": [
-"Equinor (EQNR)"
-],
-"keywords": []
-},
-{
-"key": "5d57726b3c55ada7",
-"title": "Nvidia asks AI clouds to vet their customers’ customers, CNBC reports",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXU4S3RnRlA2RzR3N0xWX0l3eDl4R2UwTERQdzZxTVVSYjUzNXhSbktNLXdoRGE1Q2dPTzdZblNkWG5vcm5fTmxiRUdrakNvNjRlNjVPeEFfckJLREJ4MnpmWXhEUkFtLWRUbEFxVDE3cWowRTBjMVF3RmprblNSSjRGXzhRYTAzSVBQM3Q5dXM3NlFp?oc=5",
-"source": "The Next Web",
-"published": 1797602786.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "15368322b0234a29",
-"title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-"summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
-"link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-"source": "CNBC Top News",
-"published": 1797602745.0,
-"stocks": [],
-"keywords": [
-"Brent",
-"Hormuz"
-]
-},
-{
-"key": "0d8e5085f8b7fbc3",
-"title": "Citi Trims Microsoft Price Target to $650, Still Sees 2027 Upside Despite Near-Term AI Worries",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYTdRY2hBZ2hvUmdsRlpPQlZyY1BEdHY5YlZET2ZKbUZiRzJ5UkZ5dTdBa0Fsc0lhSURpczZYU2VZbndhRG1SRWRTVlREaHBERkV4R3VYU0ZwblZacnJJTlFBN2NfSVYwcU5EaG1XdHViZnhaU3c?oc=5",
-"source": "BigGo Finance",
-"published": 1797602700.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "5626ad368fb0146d",
-"title": "Value Stocks to buy in 2027 that JPMorgan likes: Microsoft, Broadcom, CVS and more",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckF1Vk1OcnhFeVBZRTNOOUdWLTJRcXlhRzNSNzBRRUNHTm9Jb3BSZC0zUFNUYVlBUHZ3b291d2lNSHZIR3FwQzNGcjJBamotdFZveVAxenJOZE9HbUVGNmx1RnE0dW4yQXo3OVVReXJJdnRXeWV6NW9VeHVFXzJCamQ2cHNYaVpnV2NSWnMwLUZDcHBJeG9tSTlSR3R6cHJKYnN1WHNRWktKa2FXZEtaM1FhekR3UQ?oc=5",
-"source": "Invezz",
-"published": 1797602613.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "8692f4882b2b32e1",
-"title": "LibreOffice's new popularity shows people are tired of Microsoft's games",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVE4WWtKNzF0Q0lFXzRJSkZGWkR4aENOblRMd0xHZHhob1lPbDkteVAxY2pSQ0VRM2FDd09MRVBuZzc2bUdJNDFnZXVxZTR1Y0Z1RVFiWE9nc3hYQ0dYT2xKSHFSeEZIY3pCZFpDamdaRFNrZ2FGZUJIRmdndHJzVS1iUV9NczJnYjZBVHNFcDc5RkNwdTU3VjNFYjEyaVBCR2xLUw?oc=5",
-"source": "XDA",
-"published": 1797602420.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "38ac42e093935765",
-"title": "The Tesla Cybercab is causing chaos already",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2Zod0FPNnpTT3oxRklZRmxWQ0VXQ19hbTRack9pT2dWQzlSeXJtTWtyMXRKVzhEQ0FOUm5IbkQ0QmpOVW45X0gzcl9UQmtOa25vUWhlX0hPNm5lUWxIWUdwOTJwX1dpOHlVaHR3TTMxYlZ0dUhZN0pkMzN2RFZKX0pSYw?oc=5",
-"source": "Creative Bloq",
-"published": 1797602400.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "9590b2877e05b57a",
-"title": "You Don’t Need a Microsoft Account to Get All the Apps You Need",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDMwWlN1aU93N2w2LUlQdnFhaUZrY2tjaGdmMVdIaFd6WDFES0dhQmNqRXFLc3FFaldJQlJhRVZLc0JqNmM4Y29xQ2ZLU2x6TmVnTDcyUjRhXzQwUFB4bHZQS3VIOVZPcUs1OGRxMGxLMTlmOXAzT291cUpsejJxQTlEMWJybG1BSkpzTmcxLWJsRFB5cE9xR285VVpOS0JsSHVDOWRmS2lvdnJTQkVv?oc=5",
-"source": "Entrepreneur",
-"published": 1797602400.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "3b24702a3b3c427c",
-"title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-"summary": "",
-"link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-"source": "ECB",
-"published": 1797602400.0,
-"stocks": [],
-"keywords": [
-"ECB"
-]
-},
-{
-"key": "1fbc9a9f2526af20",
-"title": "Tesla approved for driverless testing in Arizona",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0RidWx3ZE52UWNPd1lfN25xX09DTjR0OWdNcFFlMElxZHdpMk1tWS0zQmNybWJFZ2UyZ0VjTDhPQ2lwalVDT1JjNzNWeldhamwzMUkwZlRaMzlkWFRGUmFIZDdNRFRRbWhKLXFySjh6dUFTWHE1MkNva2hjU1J1aA?oc=5",
-"source": "Drive Tesla Canada",
-"published": 1797602340.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "7a1b84318c9c9a27",
-"title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5",
-"source": "Yahoo Finance",
-"published": 1797602118.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "f0f8c8c6cf7b421c",
-"title": "Rivian Costs Half of Tesla FSD: $49.99 vs $99/mo",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT19JbzVFdkJjUW15bFZ5Y3pONkQ3U3N4a1h1bHI5bC1lclk4SU5MOE10NkZnckUwaWJDVVZPOXk4c1FHZU92RDBDNUFqQUkyU2VibGZwdXdNM1BjNzVPMWNYWlBpSThtdm1ET095UXFVQnNldmFhTGxTWTBfaXFpMzhKVWJMQXc?oc=5",
-"source": "shattered.io",
-"published": 1797601925.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "7ba3edfcdff4ce5f",
-"title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-"summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-"link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-"source": "CNBC Top News",
-"published": 1797601753.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "8a69f4d736cba03b",
-"title": "Trump’s Nvidia problem grows as Senate seeks more Cabinet testimony",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUk95d1VVbE9vTXVHOEozSEQ0aVBIMmlPOGRIMDIzY3hDQzJaQUxucGdIcmhiZEVzVm1XdVpjWmdPMVI3cXIyRW1FV3d1anpTaDE2ODNnU0V2VXJaNE1TajNVY0Y2Q1hBZGxjaldWSm5zdlR0X2c5NWF2SExqV2pNWWd1WnpTVVZ4dTl6MURKemxnX0d3TUtoQVh4aG1BUjJtbFA3TlFEWElzQjBoTEctWkdZOHE?oc=5",
-"source": "The Washington Post",
-"published": 1797601650.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "0dd4584b5e353d86",
-"title": "Microsoft's Forza Horizon 6 Edition Xbox Wireless headset just plunged to $65 all-time low (45% off)",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0FqWFZVd3BLem9jRGFPbXJwUlN0UnNleDRBN0RNRjk0ODRheUpYT083d2Z3TDdINzdDTUZfUjRVN0J4eHY4UEpKenRNOVdxTFZIVkNEcld1dkotMDMzQ2R5MjFVV05TTEd4MDJwSXVYWkRmMC1qV2N3ZmVyZjdfeFlQWG0wN0VTQTV6bThDOFZERUpmY0lYQ2VVNFgzTDRQNXFPLXVXb2hzNzQ?oc=5",
-"source": "9to5Toys",
-"published": 1797601620.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "32f235795385e2d1",
-"title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
-"source": "WSJ",
-"published": 1797600945.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "2234958f6c9b8406",
-"title": "Nvidia will enter the new year with more than a dozen governmental entities investigating the company or its former business partners. Jensen Huang faces the challenge of keeping the business on a secure footing while simultaneously defending himself.",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUkMyZWlhYXhDRzJzalhxb2pIWU1udjZDdDNKRDlCdEJKNUdqUzlrSjVlUWU1NnJ5cElSSVlTSWZMUE5Gel85ZVFUWUMta3Q0cXZmRFZsV1kxaUctNFZQVnFsS0dsV1ZzMXE0OTJXcFEwczc2R0RvV0xCV0I5ZVU2QV9NNE05ZWRYcUtySFk4T0ZhMHBSR1d4NklBVVpwMVJfQVN4S1lmcEhHQ05QQWpPS2JNNmpHQjR0b1hnOVM1ZHNaOS13czFXU1dKdzdZOU5tU1hiNFJVVXpxNlNu?oc=5",
-"source": "Facebook",
-"published": 1797600611.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "a7250815f763d252",
-"title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-"summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-"link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-"source": "CNBC Top News",
-"published": 1797600272.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "9c3c3aadab4e19f5",
-"title": "‘Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObDU0R1ZpYkZlSk9TeWNCT3QxZFlDOTRONnVTVzBOb0NPWmc4SWtOMUYtOWktYlJtcGRCYWt0SGFOTTFtWVg0U0UyZk81NTJBRWlxbnlsWG9vLWJTaVVOcWp1a2tBdHdka09RNHZJWkduVER1dkw1REY0czd3NFJVQ3Qtb0dDNnpvbEZXRzJJZ1J6TFJtbjJTTElKczltcHktZUQ5RWpDRFYxT1FjeUQ0cHJPUXpNQmJ2YjZZV2xMZ0lsLUJ1bU82cHlNR1A1Rkc0NFhicklHTHVPdWtyQ2t6U1pjWVhVRGpQd1hpM0ZkblhQd3ZnVnNYWnAyZHNSci1iWVYxVtIBigJBVV95cUxQcXppUTZPRG8yUjF3Skt2djdiMjQzMUVVaGIzNk50WjJoUEoycVdpODFEc0ZYR3Y4Qk4zSC10c3doTG1OX01zRTdFRndjVC03VFFVNndRQVBnMFZiVU9vR0R6LUNMV1piQlZUOFFfQjItT2Rtb3NJcUpuQmVXOE5nS29KUS1tdmhaMUtWN1VaSDBCXzFhOVBKQWwxOTdiUlVtclJyT2Y4cnFvYWhJT29YN09QM3BTZFMtSWJEa3NxS0k0UFFyc2E1Y25CbW52XzdBRWltYnhpcHdhbzNOcGNPMEZCcF83V0w4LWdtSzBQRll5NjJJcE9tN2o3NFlaQWJXNWVSMWhZdUYzUQ?oc=5",
-"source": "Livemint",
-"published": 1797600167.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "b99d288c3dca0dc5",
-"title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
-"source": "CNBC",
-"published": 1797600101.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "4aa7b2596a7fa158",
-"title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
-"source": "CNBC",
-"published": 1797600101.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "dd661d3ec5df4990",
-"title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1V5OEFOTG43REV2TW5IaWlyZVJ6MmdoMGJJMmEtYWxBTC04T1M3WTRrRGpfOGxjM0dvaEh2b0s1ZEJpX0JqTVVyQUtUenF1Y0FYSHNEWW1ZLVZJUzZZV0ZCd29NNDBQLUpMLUcta0h5RnlqclhGS1FqeklZYjlCMk9SRjlsUHVJQzAwN1hOeTFLcGRiRk9EcDBDek41Zw?oc=5",
-"source": "Yahoo Finance",
-"published": 1797599464.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "71bbfdaeb1c85019",
-"title": "Caspian Raven Espionage Campaign Targets Microsoft 365 Accounts in Bangladesh",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QNE1sLW03ekRwV1o2b1R5aXRIMzV2R0ViWXpNWkRETmo1MG5SbVZMQUVjbVlPWWMzNDRSTndiSFpZMTZKeWxtdTRlakg4dnNFN1dCaUZSVndVRm51RVFER1FZenZZclBzTlpnZjNGdXVadmQ4?oc=5",
-"source": "International Business Times",
-"published": 1797599427.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "4ec04e1dfc013491",
-"title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2pZZmkzemNKUXgwNmE2NTF1RkIzd3FvWmxjTU9HUUxUaDE1NXFncTRuMzhjUzVTNlBrOVhDcnBldDRqV2tvY3o1d0Z4SS1kVHUxOHFiQWUxTkIzQTVtT3NwblY4d083SjgydUFaUU9vVkhUX1Y2REs2ZmJ3UUVEc0lpbDllajBCX2pOZUxR?oc=5",
-"source": "CNBC",
-"published": 1797599357.0,
-"stocks": [
-"Nvidia (NVDA)",
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "ee8540558edd1651",
-"title": "Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZm0xeVJURU9haXJzYlZjMndWalY0Y1NfYTBDRVpSdnFfay10YkdCc1ZfZ2x6RjFRcnZQamh2Z1pWcDRkWlEyRzg5aHZtN0M4NDVDVm9wcGZQSWdWWVBEZG1ITXp1M0hMQnZfelZUaXBTcTB2emxIRlF4MG81Yy1ZRVU2SUlMdnhnR0x4VENmZi1BM2Y0bnVuQzJoQW9lS3pBeFUzdC02NlVzSG5yNWhpU3lXejJzTUlp?oc=5",
-"source": "Barchart.com",
-"published": 1797599263.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "06ca5402bbc96f6b",
-"title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
-"source": "Investor's Business Daily",
-"published": 1797599040.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "c682bcbdfc7e626e",
-"title": "One of Congress’ Best Nvidia Interrogators Is a Louisiana Republican",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQckx1bUdUWkI4WWVpYV9UdHNRa2NHVS14MGNqRkNFd3VQS2dvbGdod2F4U1NRMzJBMTMwSjMtWlJrZVFTRnlSRjBkT19ka0o3cW1DOC1STEFQX0FSS1J6T2xSRkV1ZllwNGs3TWZTLUpJTlQ2azJsenYyWDZBd29XaWtmekl1WUtlWUdvZk1tZlZRc2RpaURHdUNOTUk5dXhDUFVkVVg2MXhBTVVkbjNoTWh1NzlZUVMtUGVPVnV1Yk0?oc=5",
-"source": "Bloomberg.com",
-"published": 1797598810.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "e6c4465668b32051",
-"title": "Get your digital life in order for 2027 with Microsoft Office for $39.97",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRqZFFLdk9KZG91ZVBfaV94bktSWGlISWdSUUNfSVlWcWd4LUVBcXBHUTMwYmRxNTJreFh4b3RDQmR1aTRLZ2htdDVpZmVrZ1JGdmVTZmg5QVBHTUZ3bU02S0VqcXpXLXdYUVJXY3Z2ekp0SF9fSnEtRjlQd1UweHZKd01mMFVnU09XN2VqdTc1QlZTcnVKSGMzbG5wV1QzV1lyQnkwVVZJeEEzcWZweVhhXzV0WWxOcFJ4VjVCX2xfZzJxQkE?oc=5",
-"source": "Popular Science",
-"published": 1797598800.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "8648b7919793c551",
-"title": "Microsoft Security Scan Triggered Major Azure Outage",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSThwVjE3RDd6VGFIRkY4c2ZyZjlrSVVXZ3lJbTNacDhJMVlsWVk2Vm11aGFsX3ZGbUFpVXJ0SkI1SDc0Mk1kLWtwUV9ZUG01UjhHdDNmMGhBYjBaX043N2FERlZyZXN4cUN3S1hTRkRvaEFmSnByM2k0d2p1Vnc5S05aYUNEdUZkLXfSAY8BQVVfeXFMTlFmeGNZeDd5ZmZVTGVfTW1GOVd4ZVZqeXBnVjRvNEJoZHRNUm0ydldwMmlPeHl3YmFrMVhXS3lmMzRoUkxDcG1FUHVUNDlPcERrQS1pQmExLVc3RWFpNkZUVm1YQ0w3eGh1RVBEOGZSNkZCNmRBRUYzaXlCNVc2Zk9HUm95enc4clVxWUtvUFU?oc=5",
-"source": "SecurityWeek",
-"published": 1797598437.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "b13ef072e81fa3a3",
-"title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5",
-"source": "Nasdaq",
-"published": 1797598380.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "c436dfd8c909e5c4",
-"title": "Microsoft warns that reinstalling Windows 11 may be required to fix 0x800f081f error",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQVVMcFRRZzM3V2pRQkQyYlNRWmtPdDJCMEV4cURiMGl4ak5KSEJYSjN1WHFzQXRHYkFiUl9jZ0VMZHNVT3VhNDEtRk8ybmhiMGk1YkdfaWg1VmEyRnhmM0NTd3dJVEF0LTdjdlZNTm5BVXBXb0NNc3NxUEMzQ1JYWFJnNjNQZVBManZF?oc=5",
-"source": "BetaNews",
-"published": 1797598373.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "e73e5e4a5281c214",
-"title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2hZR1hUSmNxbEktcHRaNTNrVWJsMFEyalRUMV9tUVpJdkRMbmFwTWVzTE05ZjN3eG1KNWYxSkZnMEJ2dS1sQXRwMmpuSzNGZmdfaUdzUndMRnl1WFo4b3NmUHZBUmxHR19ZRlhnRmVtVFBiU1JQb0RrdVNXRnNRYlJEV0pTdHplUG1zU1ktNjFBRXh6Q2diRHVlaVh0MjFvelBoeVpmVEd0WGV1bEIxWG9YdjczNmYxV1dCSU9raXV4YWFNczA4TDJnV09LSHVfME5z?oc=5",
-"source": "Investing.com",
-"published": 1797598317.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "051d96290fe7d46e",
-"title": "Microsoft quietly fixes major bug that left old Windows PCs fully exposed to every new virus",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTlxT002THdMTWVpaXNER2h5aWZlMGpGUXhyVkZxaE93Q3hvSUZ5TUhwV2xDYkpWLW5JUDNlOGsyN2pFZ0loaExXSUdzRFZKNXR3eDd5Q3RXUFcyRjUxUmpRR3JLQmowWGhuY2VzY3owNi1GLXA1X044Q0o3czdCUDc3VGhla3BsanExNXZvMXRycjNZWW0tN3VwUjM3cGI3RzZYb1oyRjgyblAxNEtHNXNDekhoVHFzdWhBS21R?oc=5",
-"source": "Neowin",
-"published": 1797598201.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "81da631d04dec0f0",
-"title": "Microsoft 365 Copilot Subscriber Growth Is Slowing Down",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQW1rX3dlc0FFNF95MEQ0TzAyQm5oaUcwVXBRM2t2TUJxNDF5ck1uNG5rTi1oejktamFXOTNaV2VMT2g1QW1NcEgzWEN0SDQyTWpxSngwc2lGY3NTaTlDSHFUalFXQmx2T1Q4YkpJeEJ4c0pPWnZNZHlMbEFHRUFhb3V4U2tObC1HY0twaFBQNWRQeC1GaEdOSVQ3dlQ5S2o2VzhKb05WZW1sbDZoX2lkeQ?oc=5",
-"source": "WinBuzzer",
-"published": 1797598159.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "0c91cb290f5f466d",
-"title": "If a Stock Market Crash Hits in 2027, This Is the No. 1 Move Warren Buffett Urged Every Investor to Make",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGo5am8wejZYZXlJNWQxOTRDMDBacWxqVGQySWVLRjJvLTF3VkxhS2Jkdm9YMXJpVVl6YlVWUEFMZGJfUWJGQWd3ZmNlNDMzUmtHcElwNXRUU2podWhnNTNCOGduR0g3S055bDZ1RlF1bXVPR2Z0RkRNNi01dktkZnpxTU9zZ3h2UVFjdzg4bTZTa3dfSGZEM2NEY0E4a2JGVTR1OGFUUlY1ZkkwQUJVc0VOSm1rYjFxT0w1RmlXQ3I?oc=5",
-"source": "The Motley Fool",
-"published": 1797597901.0,
-"stocks": [],
-"keywords": [
-"stock market crash"
-]
-},
-{
-"key": "b413a542787cc544",
-"title": "Lutnick grilled by Sen. Warnock over Nvidia chips and China",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN2JadmFMS195VFByMEN6aTRqTjZJcEVyb3g2eFBzQXF6RV83TWFhcHdEei1YNGlsMUpodGJUVzZ0cThldVJoU1RWUmZBb3VvSTB6YS1ocWFHdjd5VzF5Y29BcUNpQWFSdEh4Ujk5YjNhV2JkZnVYbWJrRXJFbVUyVHJxVng3SUp0YmVEX9IBkgFBVV95cUxNU3c1MktINy1kdUNzQWxsbkVic1FMYXJfYzZiMXZnaU9FaGpWcUFLRjh6RmYzMjJDaW8zMEMxT1dHSmJPTEMxTDBBaEZDNjlqWVl4MkJrOGdINHhXMkVlYzNnNTlfTWtjRjROV1VHWURSZ3NWa2dYYmNXZl9PRXBjSjV4azZ1NUFJNUlSaDV0dWlZdw?oc=5",
-"source": "FOX 5 Atlanta",
-"published": 1797597749.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "337089e9cfde6271",
-"title": "Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGVXS3RWdGtKWjZCOWQyUjl6WE9jQVByb0VELVFvM3h0bi1rTEdxaWl4YnhUcmV0VWI5bmRUUFo4UW15QnB5UWRueHo4eDV2NzVhekVmekoxQXJTM0Y4UUppR0dpbDM1QWU3Q09RWGZNMWxCOUVLTWRhdDQzYy13MnFEOEZNX0l0V2c?oc=5",
-"source": "Yahoo Finance",
-"published": 1797597300.0,
-"stocks": [
-"Equinor (EQNR)"
-],
-"keywords": []
-},
-{
-"key": "12a11f213f8a9ff6",
-"title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEF5Y2ZWbnVZT1U3cl9KaVBsNEQyZnJNaDNYc0V0Y18za2tMS0ROVWExckNOOXV5V2NmMzd1TFZoNXdtUHRTUktMdXFJTGhjWEx1XzRBRGZGTkctSFl6UVlBdnNibk9PVHl3MXUzcDNlUE4yYXMxbWxlRDVqaE1NYmF5NlhzakxvUHhUelVtbVRLdHVBM1lqQWlYSzJabmNYNTljbDlmdjh0OHh0d3dwSUpn?oc=5",
-"source": "24/7 Wall St.",
-"published": 1797597120.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "bdd18c528ceb0b8f",
-"title": "Why was a Tesla Cybercab driving on the Miami Beach Beachwalk",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbXNPRkM5NldlZUExUWtaTDhYclR2SlNyRUY1cmtrdjFMdWx1dldXaWs5V2QtZGM0TzhaVkV3NTVOUDJWSHE0VVh6MjFNSWM0ZFNpSUVidVl6UFZPR0lRN0NPR3lJYmpaZGFLYzh4NXlpNmxET2JUdkNaeUpvcHEwT3AzQjQ1bzFQUTVBOFZydURCQzZ0MzA2S0xMZERwektFdVExVXNNWEZHRUlLcldLdTFmelloZ1MyOVFsMkhZTzA3UHk0Ul9WMVQ0MGZIb2VVaFlKQXhOdUR2X1JNUUp3WlNWbHpvSW0yaTdwV1Z6S3NHWlVCRW9QVkU1UDNZNzFRN2l1QS1JLWMwRkpsWjhr?oc=5",
-"source": "Attack of the Fanboy",
-"published": 1797597000.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "48a58bd517a40eb7",
-"title": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWZYQjA4VVdlb1ltcDFaZEl4TWFyMDRWT2hYd3dQTFNNd3QzQXItdlZNSzVQQ2t2N3lqaGZGT1lqTHlNemhWWUdzWmtob3ZsVWhLOTYwZU5ROUpWcnc0QlZyeHB1N1RtZzVRNWN1OE1GQQ?oc=5",
-"source": "Quartz",
-"published": 1797596944.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "5a0e7575500b41e4",
-"title": "Microsoft Expands Entra PIM With Just-in-Time Access for Azure VMs and AI Agents",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYnYyZmJqX1JPVG5mam13bHFKN2dLMUpLVDJLSV9NYkFLd1JoMlMyT3BFOFBGM3RfSWphWV9hRml3R25mMTBLQzhUOGx3YW9ITjdISUZ3YlNneXBfYnpzYlRYZGtmdEh6QkE?oc=5",
-"source": "Petri IT Knowledgebase",
-"published": 1797596922.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "3f627b59ea9b5e69",
-"title": "Tesla Cybercabs Outnumber Waymo’s Entire Robotaxi Fleet in Texas",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTJ3ZE1oTzU4N0Q4NXRjcmJvdzhjZnIyMjVqclVuandnelM4M2FURzJYNmJUdDVKWi1zc0U3allDN0JWWF96S2JBM2w4eGRRVnNTSk5zNFoydWFiRk9VOFliSDdDQnVvdEstNHRIRlJKLWxIeVNqVktNeHp4WHc3cEhwcjZBZmJoUUNrcWJCc2E2V25KWXQxREtNM1hxSU9E?oc=5",
-"source": "Electric Vehicles",
-"published": 1797596580.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "0cbe49f9bf73c9d3",
-"title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5",
-"source": "Barron's",
-"published": 1797596280.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "be586a0efcb02fa1",
-"title": "Tesla (NASDAQ: TSLA) Cybercab Crash Threatens Robotaxi Expansion Just As California Permit Review Looms",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXhncl9pc0FoME9YSDUydkRQY3BxRDBIb1ljS3ZrM3hOUTJEZEdScFd3WU1KaDNuQmFxajhlOUhjR3hJV3UwU3d4Q0diYzFoSlJybHFtMG9ESXNUVnRHbkpnWmpNNkVkbzU2UFdTX2RCbkNuYkROelZMQTQtV1J3MzdCemFONDBWOHoybnVDajNUamtnaVpVUlFXWW1sMnJId196RXAwRFNZdUxwOG0tQnY0RGxDVmNmZnRUd1lKVmdxcTR5VDhScFlhTmF1R0xQMS1rWHlnamw2ek5nMnpoUmRBVQ?oc=5",
-"source": "www.foreignpolicyjournal.com",
-"published": 1797596220.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "855d4fb2b9bfd0da",
-"title": "Best Buy 24 Days of Deals – Day 18: Microsoft flash sale with Windows laptops and PCs from just $380",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2szcDh4RHE4VThoS01qclc0MThTQkY4V1d5QWF3d0dDNFZWRHFlS2NkT0tFb1dFbFA5VTdXdHNGY3JMMlVub19MdlRncHRTY19wQ0J1azl1ZXpxWDdJMF9Pcmp0TGJaOG9Na1RLY2gzbVczVEh5WDZ5aXJyRWlocWQ0eW1BeUduSGFkSVhvbGhBaDNXbGk1ajFKdw?oc=5",
-"source": "9to5Toys",
-"published": 1797595920.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "a1ada5a3d49ad789",
-"title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5",
-"source": "The Motley Fool",
-"published": 1797595802.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "b411cba9640537cd",
-"title": "Microsoft Says Some Windows 11 Users May Have To Reinstall The Operating System Just To Get Security Updates Working Again",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkhBTzdyOVRaRjltME9DUDJzNmRZY2JfNU9yRjVHQ0dLYkFCNzdCck8yNnZJSG43S1R4TFlUY0VtbDU0dzR3aDl5MFFXVDlzSnA1cndXV29XaEVLM2wzV0Z2YXJWRUxzOWxLRURaN3BaRFNaTm1GTWJ0MERjNk42ak43bEk5eTVKblItQUV5M1VXYklrLWJ1NGVvdGpJWEs5b1JXeGNVNm9idTVCbE1kWUNIR2pqWnFrSm9CWGk5cHRjaDZmVDlYX2VlU0hQNU9WRTFIdGJQczA0Z1E30gHiAUFVX3lxTE8wNUFUQUNRa05NeVJTeWplRDZIaTR3R0NjODIzVFFuVXRYdnduOXlpaXljUlNndFFuRFZ6VFpOUElXUmxnM3drNjJFclZwdWJmQm0xVkYtRVNWYXdXekg3c3RTMVdibVJqVHV6NTFnQnhVU2VnbW9VcDR6cVJfVm1rcUV5UHE5NXVDem5JT1VfVS1PaXRWU1pna1ZmZURMVU8tM2NhZEI5LTBJYXBHcFNWdUxUZEgzU2taMWppdGwwdGJucUtRaHhmZHZKUWpvbTVRMkVyR05WbjNuM3F6REV4WHc?oc=5",
-"source": "Wccftech",
-"published": 1797595481.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "83e38609b8a5ad83",
-"title": "Rivian outlines plans to compete with Tesla in autonomous driving",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nanV0amNucW1ySmloWU00elVBclE3R3lPMGsxQ0E5VjdVU2QxSV8yeXUzQ3ZTSnJDT1RsQXJKb09aREVIZmJrZ1c4Q0E0QVBQcU5IMldQYlNKcEdCN00zWDl1MTFqRjdNMkQteVU4MWFxUHVXM1VjX1V3?oc=5",
-"source": "Crypto Briefing",
-"published": 1797595446.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "e7f5c3841c512191",
-"title": "Update: Market Chatter: Meta Platforms Launches AI Limits for Employees to Curb Costs",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEJpR1B0UVE0ekhmcVF5c1Z6aUFiYklwMUZ4T3d0elNaV05KY1hqS0FqLXZ0N2xIYzN0VTZHcXFad3VyT0NFbU80Umw3MENsbmFYbVZpTU5tekFybUV1Q0w4ZW1uNi1UVTBDcW9fcVpudlVzNjFiZzNIck1zM2xzNHhheFBYM2Jlc2drakV3Yng1WWZvZFhGR281ZDlwUWtpYk1BTnhiSlZGV3BSRUw1MzJoSQ?oc=5",
-"source": "Moomoo",
-"published": 1797595408.0,
-"stocks": [
-"Meta (META)"
-],
-"keywords": []
-},
-{
-"key": "a0c5bb7d958c4cf5",
-"title": "COMMENTARY: BoE surprise, Nvidia roller coaster, and the cyber tax: The financial week in five charts",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHdxaF9xdDh4elJTMFJjNlFHSGh5ZnBvaDFmWkItQ0lmY0xwU1NuUHRsR2I1RmJGVzZLaEsyQU5CZ3N5NmlxYlpGbEY1SHlwNG1fajFHMVBYX3ZRb2xDNTU4YW5vOGtSVDdCUEJUTHJma0VzYTB3bHZtNFVPQnctWVZ2b25pT05RUTNZT1NlaF9IUE5NUUpfVUVLRGtaOHRXN2FUWjduNjVfLWN4WUZ5WEJFbGQzVGJlbzVnMURHaG4zUk4wc1JBekVzODRiN2hmYjN3Q3RPTQ?oc=5",
-"source": "Reuters",
-"published": 1797595303.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "94b70b86774c8dbd",
-"title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmM4MGNYSDkwaGtxLVlfb0RrMkVDQjF4RzhUN2N4ZVk0aXdtOHpqUVZ3OUoyWEgyc2Z6ZWlFUEthaUlROFZuNXhQUWF1Rm5nMVpxNzVfZnV6eEI4cWY1aXlyWVNNWEZKaUJJRlNpOFU3WWQ0Rm1wa2dWYjJ6YnFKdkRxTjl4eko2R3RFNHRLbHA5WEI0?oc=5",
-"source": "Barron's",
-"published": 1797595260.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "20ec9887096b852a",
-"title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUMxWmJSMlFtdElrZFBEZE1wbXJUeGJWZ0ZTZ1VoRjh6MU1lSkFLRzRkTG16UGJDMUQ4cmd5WWZqYnBvSWRhekpKNVhLeS1SZzMxRXNkdnZVbW5majNIVUVEYTJRbkVmRXA2TWI2bUdfUWxpUlA3WG9jRjloaTRkR1dqNmJHZDdKY2tvQ2tLWWkwUm1TWW5IWnNDYw?oc=5",
-"source": "Yahoo",
-"published": 1797595204.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "dbdda148574f83cb",
-"title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iYURudTNSMllkY1F6OHZrV0hJUEJSV0dBbXBrVVNzNmZmSWRuaWR3aE9JcVRrbVM5THlMMS1hcXFpM1pzLVZCSzRJM21sbXFOTjVGVjhaSXZxYlZQOGlydkdkdlZJZFZYWVZ4N1dobHBQR3lJV3ExSHBfZ9IBgAFBVV95cUxOcFRZR2ctU2RDVkVIbFdmTENaNU56NGRudkh6OHRZdnB6WWVIY1JNcWJEVlJYTkhhZ1NlU2V0cl9OZXlZZVpFUzdjNUc2dlo1UWpEU2tiY2VnZTBWbUlOX3o5bWxPMkUxX0RsSlJ4dWxtU0NpTHdqaWgxclpMdks3Wg?oc=5",
-"source": "CNBC",
-"published": 1797595201.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "66cb1cb407ce6387",
-"title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
-"source": "The Verge",
-"published": 1797595200.0,
-"stocks": [
-"Tesla (TSLA)"
-],
-"keywords": []
-},
-{
-"key": "ae412e96d843a2b8",
-"title": "Microsoft’s President Wrote Nearly 5,000 Words About AI. One Analogy Stands Out",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWNiRmF5UHdrMEV2Mks5NGNOcEs4RFpJVDVTM3hHYWFValR0ZGRvZlRobVBXekFRcEEtMkZYbTBFT2ZKUTYySWlXOFUzTmtONlZNZHdkdVlxV2ItOG1oaXZJbjJ0TDkyNldFb1ZOZHNSVmpjVUhpUnFDRzJhTUJkSA?oc=5",
-"source": "Yahoo News Singapore",
-"published": 1797595200.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "4377535c483e2410",
-"title": "$200M Nvidia chip theft in IE raises fears of wider trafficking operation, national security concerns",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb3lSVllyZm5fNk0xVml2TkN6ZGlFTURsVWlGRHZGbDdNRW81dWpWeXZ1c1ZyOVNGTzVBRE5kZEFUbDgyNm9Fakp1S21xaVpEQ0hsYi1ESExSbFNIMnVtaEJ5bEJiTWFfSXZwd0FEakFCOHZBcnFJWnJYVjBScTNLaU1BS2xPdWZ6bmV5TXJhZ0ZIcDQ4SzB3eFBNLTZaeFZkOEFaWEZEdGZOUENleURrYlpVMzc4QzhyUjNIY1FWWTdWZndIY0g0M2gzQVM5Uk5jZUpJRg?oc=5",
-"source": "ABC11 News",
-"published": 1797594997.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "75e82d1b3b772ee4",
-"title": "3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5",
-"source": "Barron's",
-"published": 1797594780.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "826c659734e16914",
-"title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUlZNlRBWlVQdkNCMV9OTHNvaUJHM1JjcGV2MHhTeng2a2J0VmFhOHVyU1M2bXE1a3NqaUp3aS1YZFU0bERNYjFQRl9yU2pOcWphXzA4RUFBQ004cXZmVm1xUkhrWTJfR2VyY0Y2Uk00TmQzX1pqcDlQT3FueUZ0Qkx1T0NKXzduSHhFZDFhUjZJNjlTbjdjM2VZN2lka1Yy?oc=5",
-"source": "Yahoo Finance",
-"published": 1797594601.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "70c6284b7dbf6ae1",
-"title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXVLUGJSd2NLR3Q5U25zN2x4bC11LWFRb3dTUjFNVDRzWTUtS0ZUOFluMnR6Rmt1NFFvcUlsYXVRSUpTUVJSRWFuV0wyazRYdHNDQllBcUFYSWdrVlE1S0tzTExDOTItbHIwZ25WVzRuUThKc2g2ampGZGVSdTJ6QWFxX2ZKLUk1LW0tR1VuQUNFeU9WS0F0QzRrZWdrbkR5azNnUHRlZXpzZw?oc=5",
-"source": "Nasdaq",
-"published": 1797594600.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "b3862ce921238210",
-"title": "COMMENTARY: Trading Day: Nvidia supercharges Wall Street surge",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcG15d3ZHazZ2ZHpLaE5PbXVxOWViYlptcHVKdS0zdnZfMmdPN1kyTDNlcXZqaEZOMmhqN2N3U2d1UzJaMnBwZ3NPMzF1TS1La1VXQWs2Q0c4MTVLMjNUYmxEczloWkNFRzlCUFU5QmtWU2ZqeDBSaDh3d1hOa1h2cmlSSmszQkE5N3QtUFZMenhkZ1JSajE3MWRVYmRpcDItVTlYeFhR?oc=5",
-"source": "Reuters",
-"published": 1797594139.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "6c37e49a409cd4e8",
-"title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzlUYnNkRVFwUEt2TkFvcXF5VWx1UlpsYk1VS00zZ3hKdGhzeVlUYlg3bENLRkdFdUZXQTc1MjZqeDFILWxpQVlwVHJ2Sko5QUQ3WktQRmRhcmlUczFYaW5JOTJrTXQzT09jYWRhcl9rbG5HZ1Y4SDhEc3dkRFBmek5QMjhYRmkwZF9tWEc2WVBmOXAyNkE?oc=5",
-"source": "Nasdaq",
-"published": 1797594000.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "c88c169a496edd1e",
-"title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2F6dGhDeTg2YU01bklieXVYcFJfeWRQRG9FbUMwRUJvZ1hmNnI2d1hBRnpLRTZiaTRwallTdzN2WUwzQXlTbEoySjR2b2F5cm1RN3IzUDNtbkRZQmE3VFBIVHZuZXhOQk9JNzRSb00zWjhFTkpZRkJueFQ2dlJkUTdxcHlMaDhlamdsTmFadFkzZ2MtdlVkbVdkOHdLTWpkUXcyWVY4RXZ2R1I0bzA5cjN5aWpHbFdfbHVZMWJQbUNSRmtFU3JfS0h2Wl9yWHBnZzhoMkFERHdRQzU5azVqNGtEblF2WmhXcVlWc2gzU1Mxa3VV?oc=5",
-"source": "Benzinga",
-"published": 1797593885.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "0e38ebb384d2fce5",
-"title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUnhQN1dvcDN3REpoNEVRM3plTDJ6UzNpSHRzVS1VWE51M1FnUTd4bndKQWx0RlNzZ2JUcGdWOXFFbFNtenMydU5yczJ3MG9ROE1RZkVEOTVqVnlqd08xelVPeEZjbXVqZ0lNbGw5RElxdnBvQ2dISVd0cl9JTDZ1SnRMTG5JZHV0N2RJUzhKNEI3d2pZVko2SThkRUlPR3AtUzZHQWMwX08yaTZ2YzhfV2hPYVpBcDhvMHdNWkVBczBNMEpqY1EtUmpaWXY0U1NpWTNrVmF1UHpLYU0xT0k2dm9scGdsMlNXanJqcXRaa3h4X2VpYW52VG9xYkY?oc=5",
-"source": "TradingView",
-"published": 1797593885.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "17322a768aeff7d5",
-"title": "'This option reinstalls your current version of Windows 11': Microsoft advises full system repair to fix December update failing to install — which is highly unusual, but you shouldn't panic",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNaEVjVV9MdnBHb2p3RFpON05MSTNEV0QxdmFQN0RBM0dWLVRKejZrZENIZkZIcmJUZWhjcl9ValZhWEVQdDFUZ05jcE5EeGdMUkdnQ3ljSEpJRE55aVVDVDdNbjJna0hzUGEtVnhVVFZiekpkZ2RRNGFDc2lkaEVKS29qQVA5aE9HRkVMSHMxcnlKSlBlbkF0TWZSdXpKMnV5ZWJpTXVnUnRlMk1tSUdtLUUzdDZ1UGtrT2dvNC1Lc1lZb1ZBWEM5alM4eC1Ja0ZRb0RqcVpyX25GZE1oZzNVWGpkSTVYbGRsSjFoSWUyZG1iVmV5cm5FbEJmNnBZSVpaVkNMcVprSTVVU3Rhc2xJM1lka0cyVTRfQXdTZWdPemFvWFFzUVJIbkNvRl9kYkMwcG9jTmY2QXFsRnJZcjF0czRTMmJEZ2ZNVmVN?oc=5",
-"source": "TechRadar",
-"published": 1797593814.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "c027a9030b55fe27",
-"title": "Equinor confirms concept for Norway’s largest undeveloped oil find",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0laRHhEcTN5SGJkSG1Rc1k5MTdDanQwX1pwcUVVLVZSclpVdDdSTTBsRG5UVlNSckZPc1V3cmtFYTRNTC1pWHVCSTJOTGFfUTltMFJUd1cxV3VJaGVkbWNyXzlzNnZKVGVIOTJEbzMzR3pzQkdKUXBjU2xISVpMR1pqb2lhZ2pxMUQtMTdxN1pkOFM0SXVhc2pHbTRsb2FIdWJ1V1d2Rjh1NVNkZU94Skk4TzZLZE5UV2ZIVmR1c09oQm95R0E?oc=5",
-"source": "Upstream Online",
-"published": 1797593734.0,
-"stocks": [
-"Equinor (EQNR)"
-],
-"keywords": []
-},
-{
-"key": "e87bf10c7cbc34cd",
-"title": "Equinor moves forward with the development of Wisting",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xOFJicy0wRWd0N2tMRnNWRTkwMXhZSVRHclduRTFmTkRaQ3hzTnNBMjRRN1ozU1ZqdHFYdTV5SWlSQmJiNGM3azhrTFdvT1U1QTl6dGlrVHd6VjVFdzR6QzMxVkRnY1FGN0pKNVh2aDNtdw?oc=5",
-"source": "EnergyWatch",
-"published": 1797593698.0,
-"stocks": [
-"Equinor (EQNR)"
-],
-"keywords": []
-},
-{
-"key": "76024b5c1d21dc45",
-"title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-"source": "Reuters",
-"published": 1797593691.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "30229d87a81a42cf",
-"title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1hyTGRfSmFfejdWR0pMaVpUX2xrdjhRMW5xZDBGYTVwby1iUHZHOGpCWEY4X3EwX2tBeExmZmh5SUo4UGdSMS1ydThyQkpJNVhGN3g0UkdtUDRRRWJ3Mjd0RXBfNU9aeWhrYWJhSmVldER0bnlQek4wUVlNOTZxenhGc0tJNWV0eWdzZDZ3Z21fempkX0pnZDdMd1lSQkVSTFhnMVVDUmVnRTZya28tR3RFZVhUanpZSlNr?oc=5",
-"source": "Euronews.com",
-"published": 1797593684.0,
-"stocks": [
-"Nvidia (NVDA)"
-],
-"keywords": []
-},
-{
-"key": "5ba561b812642475",
-"title": "GPT-6.3 Astra is now available in Microsoft Copilot",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQUVqYTJRTlJ5amMwdlVuWm5UeGQwNDBnOExXVHUwUDZCaV95X0FFZ1N0TEU2Rkx0ZS04MjZScDlVWTRDM2pyVldaLVYyZkJFcjRMT25YZUhJUndvVFpiaHV5Nmh5SkkzOGpnLXdJbTFCNDdfVUZtRlV2N0hVbmZzQWphNHhMZw?oc=5",
-"source": "Neowin",
-"published": 1797593521.0,
-"stocks": [
-"Microsoft (MSFT)"
-],
-"keywords": []
-},
-{
-"key": "d6a6305b90151d19",
-"title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-"summary": "",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXVzNno1MF81MUhQNnR2VVJpQWRPNXFVbFBQdWd3Y0FibXlidXFlTWFJTFlxSmZ0TlF1TWFxZ185ZV9IazdVVGsxVGRSdm5QcEgwd1dXNGVLbXNiZGk0bGlfbXdXX0lFS05xdU1OSjFRTDFBTWhXcGxGMC11YlhNVHdwclYyTjBScnp2ZU5FN21UaWtIOC1kMy1makdTWG9xYWxQSEpRZU1UNlJ0cmE2VGlQaG1TQ05SeV9jY1lDT3Y5ZjdXYXJv?oc=5",
-"source": "The Motley Fool",
-"published": 1797593401.0,
-"stocks": [
-"Nvidia (NVDA)"
 ],
 "keywords": []
 }
